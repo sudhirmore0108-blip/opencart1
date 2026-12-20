@@ -14,7 +14,7 @@ type CustomerRow = RowDataPacket & {
 test.describe('OpenCart UI + Admin + MySQL', () => {
     test('registers and validates one customer across UI, Admin, and MySQL @master @regression @db', async ({
         homePage,
-        registerPage,]
+        registerPage,
         adminLoginPage,
         adminCustomersPage
     }) => {
