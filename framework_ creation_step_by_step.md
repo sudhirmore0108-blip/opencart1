@@ -646,11 +646,15 @@ git add . (or)
 git add -A
 
 #to commit files to git local repo
-git commit -m "Initial commit"
+git commit -m "type commit message here"
 
+#connect with github repo
 git remote add origin https://github.com/USERNAME/REPOSITORY.git
+
+#push to github repo
 git push -u origin master
 
+#pull from github repo
 git pull
 ```
 
